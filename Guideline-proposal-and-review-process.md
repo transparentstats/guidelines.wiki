@@ -3,9 +3,12 @@ _This is a rough draft of the proposal and review process for FAQs and exemplars
 
 ## Steps to develop an FAQ
 
-1. **Create Google docs initial version.** FAQ started in Google docs and developed among initial authors
+1. **Create Google docs initial version.** FAQ started in Google docs and developed among initial authors.
+Place each FAQ as one file in the [FAQ folder on the shared Google Drive](https://drive.google.com/drive/folders/0B8SF-zy_7oe9aGd3LUNQNnlOUUE)
 
-2. **Port to markdown/git.** Once developed to a point where broader feedback is desired, FAQ is ported to Markdown in a separate branch of the github repo named after the topic. All work on that topic will be conducted on that branch (*not* master) until it has passed review.
+2. **Port to markdown/git.** Once developed to a point where broader feedback is desired or once there is no more edits and comments for 5 days, 
+FAQ is ported to Markdown in a separate branch of the github repo named after the topic. 
+All work on that topic will be conducted on that branch (*not* master) until it has passed review.
 
 3. **Create issue to track review.** Authors create a github issue called *First review of [topic] FAQ complete* with the **FAQs** tag and this checklist as its contents:
 
@@ -39,15 +42,18 @@ _This is a rough draft of the proposal and review process for FAQs and exemplars
    ```
    - [ ] First review by another community member *with* subject matter expertise
    - [ ] Second review by another community member *with* subject matter expertise
+   - [ ] Check & fix coding style
    - [ ] First test by another community member *without* subject matter expertise
    - [ ] Second test by another community member *without* subject matter expertise
    ```
+Coding style: see [[Exemplar-Style-Guide]] 
 
 3. **Update issue as review proceeds.** As the above checklist is completed, the issue description should be updated to tick those boxes like so:
 
    ```
    - [x] First review by another community member *with* subject matter expertise
    - [ ] Second review by another community member *with* subject matter expertise
+   - [ ] Check & fix coding style
    - [ ] First test by another community member *without* subject matter expertise
    - [ ] Second test by another community member *without* subject matter expertise
    ```
