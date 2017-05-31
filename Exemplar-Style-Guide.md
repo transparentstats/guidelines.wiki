@@ -1,3 +1,6 @@
+We will adopt [tidyverse style guide](http://style.tidyverse.org/) with the following additions:
+
+
 Concrete examples for this style guide is in the "Effect size" guide. Each of the following section may contain pointer to particular location in that guide.
 
 
