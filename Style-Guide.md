@@ -6,6 +6,7 @@ This document contains a style guide for guidelines (i.e. FAQs and exemplars).
 - The document should contain a *teaser figure*: an annotated plot that explains the concept in the title of the guide. The first figure should be as self-contained and self-explanatory as much as possible.
     - *Should we say this should be generated from a hidden chunk of R code? That would make it easier to edit, but also a little more annoying to develop depending on the complexity of the figure. ---Matt*
     - *I'd side with hidden R code when possible. You can just source the figure out to an external R file. Also, you can set the output format to svg via `dev: CairoSVG` ---Steve*
+    - *Good point about SVG figures, we should probably set it so that all figures are SVG to make output look better. ---Matt*
 
 - The document should include an auto-generated floating table of contents for navigation.
 
