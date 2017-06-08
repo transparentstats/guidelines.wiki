@@ -66,7 +66,7 @@ This basic structure will not always apply exactly, but should be close:
 
 ## Code style
 
-We will adopt [tidyverse style guide](http://style.tidyverse.org/) with the following additions:
+We will adopt the [tidyverse style guide](http://style.tidyverse.org/), with the additions outlined below.
 
 Concrete examples for this style guide is in the "Effect size" guide. Each of the following section may contain pointer to particular location in that guide.
 
@@ -117,6 +117,6 @@ Boilerplate not necessary for the gist of the code should be put in this chunk. 
 
 
 ### Reporting text
-For numerical output, write an example in a blockquote. Use an inline R code chunk in the text to refer to actual values in the code. Use the `o_()` function (defined in the boilerplate header above).
+For textual reporting of results (e.g. numerical results), write an example of text that could be put in a paper in a blockquote (`>`). Use an inline R code chunk in the text to refer to actual values in the code, and wrap numerical output with the `o_()` function (defined in the boilerplate header above).
 
 
