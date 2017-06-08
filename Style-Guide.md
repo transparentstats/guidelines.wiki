@@ -65,18 +65,58 @@ This basic structure will not always apply exactly, but should be close:
 
 ## Code style
 
-### Setup chunk
+We will adopt [tidyverse style guide](http://style.tidyverse.org/) with the following additions:
 
-- Setup chunk should have warnings and messages disabled for concise output, and should be named "setup_n" for exemplar *n* in a document.
+Concrete examples for this style guide is in the "Effect size" guide. Each of the following section may contain pointer to particular location in that guide.
 
-- If only a single function or two is needed from a package (or if the package has the bad behavior of clobbering the namespace), use import::from() instead of library() to load the functions needed. Otherwise, with exception for common packages with a large set of functions (e.g., tidyverse), include a comment indicating the functions the library loads in the setup chunk.
+### Default packages and header
+For readability, we prefer to use packages in `tidyverse` over standard R or other packages when possible. Use `dplyr` for data manipulation and `ggplot2` for visualization.
 
-- Boilerplate not necessary for the gist of the code should be put after the setup chunk in a hidden "boilerplate_n" chunk.
+At the beginning of the exemplar, add the following code chunk (replace `n` in `setup_n` with the exemplar number in the document):
 
-### All code
+```{r setup_n, warning = FALSE, message = FALSE}
+library(tidyverse) # for data wrangling and plotting
+library(broom)     # for tidy(): extracting model results in table format
+```
 
+The setup chunk has warnings and messages disabled for concise output.
+
+If only a single function or two is needed from a package (or if the package has the bad behavior of clobbering the namespace), use import::from() instead of library() to load the functions needed. Otherwise, with exception for common packages with a large set of functions (e.g., tidyverse), include a comment indicating the functions the library loads in the setup chunk.
+
+Even if some of the libraries needed for this exemplar are already loaded prior to the beginning of the exemplar (e.g., in the FAQ or another exemplar), repeat this code chunk here. This will keep everything in the same locus of attention.
+
+After the setup chunk, add the following code chunk (replace `n` in `boilerplate_n` with the exemplar number in the document):
+
+```{r boilerplate, include = FALSE}
+set.seed(12)
+o_ <- function(x, k = 3) format(x, digits = k)  # for decimal point formatting
+```
+
+Boilerplate not necessary for the gist of the code should be put in this chunk. Change the random seed if desired for your data generation (if you do not use data generation, you can delete the `set.seed` call).
+
+
+
+### Code chunks
+
+
+
+## Code chunks
 - All code chunks should be named
 
 - Prefer multiple lines with piping over compact but more difficult to read one-liners when it comes to function composition.
 
 - Output of code should generally have some explanation of it.
+
+- Each code chunk should end with a line with one variable name. That variable is the main output of the chunk. Such variable may be a number, a plot (as `ggplot` object), a table (as `tibble` object), or a structure with special print function (e.g., the output from `cohen.d()` below). 
+
+    *What is the rationale for the above recommendation? If the code chunk itself already gives output and the result is not used in future chunks, I think this makes the code more verbose without making it clearer. ---Matt*
+
+- For model output (e.g., from `lm()`), use `tidy()` function from `broom` package to extract important parameters in table format.
+
+*Example:* (Notice `cohen_d`.)
+
+
+### Reporting text
+For numerical output, write an example in a blockquote. Use an inline R code chunk in the text to refer to actual values in the code. Use the `o_()` function (defined in the boilerplate header above).
+
+
