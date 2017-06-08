@@ -109,7 +109,7 @@ Boilerplate not necessary for the gist of the code should be put in this chunk. 
 
 - Each code chunk should end with a line with one variable name. That variable is the main output of the chunk. Such variable may be a number, a plot (as `ggplot` object), a table (as `tibble` object), or a structure with special print function (e.g., the output from `cohen.d()` below). 
 
-    *What is the rationale for the above recommendation? If the code chunk itself already gives output and the result is not used in future chunks, I think this makes the code more verbose without making it clearer. ---Matt*
+    - *What is the rationale for the above recommendation? If the code chunk itself already gives output and the result is not used in future chunks, I think this makes the code more verbose without making it clearer. ---Matt*
 
 - For model output (e.g., from `lm()`), use `tidy()` function from `broom` package to extract important parameters in table format.
 
