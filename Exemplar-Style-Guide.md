@@ -1,3 +1,6 @@
+*I've incoporated this content in the overall [[Style Guide]] ---Matt*
+
+
 We will adopt [tidyverse style guide](http://style.tidyverse.org/) with the following additions:
 
 
