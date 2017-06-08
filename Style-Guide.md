@@ -89,7 +89,7 @@ Even if some of the libraries needed for this exemplar are already loaded prior 
 
 After the setup chunk, add the following code chunk (replace `n` in `boilerplate_n` with the exemplar number in the document):
 
-<pre lang="no-highlight"><code>```{r boilerplate, include = FALSE}
+<pre lang="no-highlight"><code>```{r boilerplate_n, include = FALSE}
 set.seed(12)
 o_ &lt;- function(x, k = 3) format(x, digits = k)  # for decimal point formatting
 ```
