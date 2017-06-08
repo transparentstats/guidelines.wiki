@@ -1,16 +1,19 @@
 This document contains a style guide for guidelines (i.e. FAQs and exemplars).
 
 
-# Overall
+# Overall{#overall}
 
 - The document should contain a *teaser figure*: an annotated plot that explains the concept in the title of the guide. The first figure should be as self-contained and self-explanatory as much as possible.
     - *Should we say this should be generated from a hidden chunk of R code? That would make it easier to edit, but also a little more annoying to develop depending on the complexity of the figure. ---Matt*
     - *I'd side with hidden R code when possible. You can just source the figure out to an external R file. Also, you can set the output format to svg via `dev: CairoSVG` ---Steve*
+    - *If the whole figure can be generated in R without unreasonable amount of pain, we'll prefer that + including hidden code. Otherwise, I'd suggest generating plots in R (+ include the hidden code) and compose them together elsewhere.  (The case in point: I wouldn't be able to reproduce the effect size figure solely in R.) ---Chat*
+
 
 - The document should include an auto-generated floating table of contents for navigation.
 
-- Internal links should be created by adding a concise id to a heading (by appending `{#some_id_name}` to it) and linking to that id. Do not use auto-generated ids, as they will break if the heading text changes.
+- Internal links should be created by adding a concise id to a heading (by appending `{#some_id_name}` to it) and linking to that id. Do not use auto-generated ids, as they will break if the heading text changes. See the markdown source for this section as well as [this link](#overall).
 
+    - *Is there a way to hide the custom ID in the section name of the output?---Chat*
 
 # FAQs
 
@@ -23,6 +26,7 @@ This document contains a style guide for guidelines (i.e. FAQs and exemplars).
 
 - **Should use external references as much as possible.** 
     - Avoid original content. Cite (almost) every claim.
+        - Prefer citing books, archival publications over Wikipedia or websites (as the content may change without our awareness.)
     - Use quotes as backup, set in blockquotes (a new line starting with `>` in markdown).
     - Citations should try to be specific where possible: cite page numbers for papers and chapters for books (book page numbers can change from edition to edition).
 
