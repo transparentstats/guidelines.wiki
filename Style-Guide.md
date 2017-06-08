@@ -70,15 +70,16 @@ We will adopt [tidyverse style guide](http://style.tidyverse.org/) with the foll
 
 Concrete examples for this style guide is in the "Effect size" guide. Each of the following section may contain pointer to particular location in that guide.
 
-### Default packages and header
+### Default packages, setup and boilerplate chunks
 For readability, we prefer to use packages in `tidyverse` over standard R or other packages when possible. Use `dplyr` for data manipulation and `ggplot2` for visualization.
 
 At the beginning of the exemplar, add the following code chunk (replace `n` in `setup_n` with the exemplar number in the document):
 
-```{r setup_n, warning = FALSE, message = FALSE}
+<pre lang="no-highlight"><code>```{r setup_n, warning = FALSE, message = FALSE}
 library(tidyverse) # for data wrangling and plotting
 library(broom)     # for tidy(): extracting model results in table format
 ```
+</code></pre>
 
 The setup chunk has warnings and messages disabled for concise output.
 
@@ -88,10 +89,11 @@ Even if some of the libraries needed for this exemplar are already loaded prior 
 
 After the setup chunk, add the following code chunk (replace `n` in `boilerplate_n` with the exemplar number in the document):
 
-```{r boilerplate, include = FALSE}
+<pre lang="no-highlight"><code>```{r boilerplate, include = FALSE}
 set.seed(12)
-o_ <- function(x, k = 3) format(x, digits = k)  # for decimal point formatting
+o_ &lt;- function(x, k = 3) format(x, digits = k)  # for decimal point formatting
 ```
+</code></pre>
 
 Boilerplate not necessary for the gist of the code should be put in this chunk. Change the random seed if desired for your data generation (if you do not use data generation, you can delete the `set.seed` call).
 
@@ -99,9 +101,6 @@ Boilerplate not necessary for the gist of the code should be put in this chunk. 
 
 ### Code chunks
 
-
-
-## Code chunks
 - All code chunks should be named
 
 - Prefer multiple lines with piping over compact but more difficult to read one-liners when it comes to function composition.
