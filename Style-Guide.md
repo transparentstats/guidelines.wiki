@@ -1,7 +1,7 @@
 This document contains a style guide for guidelines (i.e. FAQs and exemplars).
 
 
-# Overall{#overall}
+# Overall {#overall}
 
 - The document should contain a *teaser figure*: an annotated plot that explains the concept in the title of the guide. The first figure should be as self-contained and self-explanatory as much as possible.
     - *Should we say this should be generated from a hidden chunk of R code? That would make it easier to edit, but also a little more annoying to develop depending on the complexity of the figure. ---Matt*
