@@ -15,6 +15,8 @@ This document contains a style guide for guidelines (i.e. FAQs and exemplars).
 
     - *Is there a way to hide the custom ID in the section name of the output?---Chat*
 
+    - *Ah, apparently this works for RMarkdown but not for github's markdown. RMarkdown accepts this syntax and translates it into an anchor tag. So for github I guess I'd suggest using the `<a id="..."></a>` approach. ---Matt*
+
 # FAQs
 
 - **Should be addressed to both authors and reviewers.** Thus "you" is avoided since it's ambiguous.
