@@ -7,6 +7,7 @@ This document contains a style guide for guidelines (i.e. FAQs and exemplars).
     - *Should we say this should be generated from a hidden chunk of R code? That would make it easier to edit, but also a little more annoying to develop depending on the complexity of the figure. ---Matt*
     - *I'd side with hidden R code when possible. You can just source the figure out to an external R file. Also, you can set the output format to svg via `dev: CairoSVG` ---Steve*
     - *If the whole figure can be generated in R without unreasonable amount of pain, we'll prefer that + including hidden code. Otherwise, I'd suggest generating plots in R (+ include the hidden code) and compose them together elsewhere.  (The case in point: I wouldn't be able to reproduce the effect size figure solely in R.) ---Chat*
+    - *I think starting with that approach for quick prototyping of the figure is good, but once we know what we want it might be good to port it back into R at some point to make it easier for anyone to contribute to. The figure you made, for example, would be a pain to make in ggplot but I think would be doable, and once there would be able to be modified through git like everything else. ---Matt*
 
 
 - The document should include an auto-generated floating table of contents for navigation.
