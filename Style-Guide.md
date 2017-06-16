@@ -14,9 +14,13 @@ This document contains a style guide for guidelines (i.e. FAQs and exemplars).
 
 - Internal links should be created by adding a concise id to a heading (by appending `{#some_id_name}` to it) and linking to that id. Do not use auto-generated ids, as they will break if the heading text changes. See the markdown source for this section as well as [this link](#overall).
 
-    - *Is there a way to hide the custom ID in the section name of the output?---Chat*
+    - Convention for anchor ids: prefix the id with `faq_` or `exemplar_`. Use underscore between words. Example:
 
-    - *Ah, apparently this works for RMarkdown but not for github's markdown. RMarkdown accepts this syntax and translates it into an anchor tag. So for github I guess I'd suggest using the `<a id="..."></a>` approach. ---Matt*
+   ```
+   <a id="faq_how_reporting"></a>
+   
+   ## How should effect sizes be reported?
+   ```
 
 # FAQs
 
