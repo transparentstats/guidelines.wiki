@@ -98,7 +98,7 @@ After the setup chunk, add the following code chunk (replace `n` in `boilerplate
 
 <pre lang="no-highlight"><code>```{r boilerplate_n, include = FALSE}
 set.seed(12)
-o_ &lt;- function(x, k = 3) format(x, digits = k)  # for decimal point formatting
+format_num &lt;- function(x, k = 3) format(x, digits = k)  # for decimal point formatting
 ```
 </code></pre>
 
@@ -124,6 +124,6 @@ Boilerplate not necessary for the gist of the code should be put in this chunk. 
 
 
 ### Reporting text
-For textual reporting of results (e.g. numerical results), write an example of text that could be put in a paper in a blockquote (`>`). Use an inline R code chunk in the text to refer to actual values in the code, and wrap numerical output with the `o_()` function (defined in the boilerplate header above).
+For textual reporting of results (e.g. numerical results), write an example of text that could be put in a paper in a blockquote (`>`). Use an inline R code chunk in the text to refer to actual values in the code, and wrap numerical output with the `format_num()` function (defined in the boilerplate header above).
 
 
