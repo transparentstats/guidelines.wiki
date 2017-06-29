@@ -34,7 +34,7 @@ Place each FAQ as one file in the [FAQ folder on the shared Google Drive](https:
 
     All comments and discussion about the guideline should be made on this pull request so that everyone involved in the review is notified and so that relevant comments and changes are documented.
 
-5. **Accept request to merge topic onto master.** Once the above reviews are complete and all boxes checked, the pull request is accepted by a core member who is *not* one of the primary topic authors.
+5. **Accept request to merge topic onto master.** Once the above reviews are complete and all boxes checked, the pull request is accepted by a [guidelines-core](https://github.com/orgs/transparentstats/teams/guidelines-core/members) member who is *not* one of the primary topic authors.
 
 
 # Steps to make minor changes to an existing guideline
@@ -92,4 +92,4 @@ Major changes are any that change meaning or add new content (e.g. a new exempla
 
     All comments and discussion about the guideline should be made on this pull request so that everyone involved in the review is notified and so that relevant comments and changes are documented.
 
-5. **Accept request to merge topic onto master.** Once the above reviews are complete and all boxes checked (or struck out), the pull request is accepted by a core member who is *not* one of the primary topic authors.
+5. **Accept request to merge topic onto master.** Once the above reviews are complete and all boxes checked (or struck out), the pull request is accepted by a [guidelines-core](https://github.com/orgs/transparentstats/teams/guidelines-core/members) member who is *not* one of the primary topic authors.
