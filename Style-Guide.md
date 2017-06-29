@@ -24,7 +24,7 @@ This document contains a style guide for guidelines (i.e. FAQs and exemplars).
         
         ## How should effect sizes be reported?
         ```
-        (the blank line between <a> and header is necessary to ensure the header is parsed properly)
+        (the blank line between `<a>` tag and header is necessary to ensure the header is parsed properly)
 
 # FAQs
 
