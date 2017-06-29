@@ -12,15 +12,17 @@ This document contains a style guide for guidelines (i.e. FAQs and exemplars).
 
 - The document should include an auto-generated floating table of contents for navigation.
 
-- Internal links should be created by adding a concise id to a heading (by appending `{#some_id_name}` to it) and linking to that id. Do not use auto-generated ids, as they will break if the heading text changes. See the markdown source for this section as well as [this link](#overall).
-
-    - Convention for anchor ids: prefix the id with `faq_` or `exemplar_`. Use underscore between words. Example:
-
-   ```
-   <a id="faq_how_reporting"></a>
-   
-   ## How should effect sizes be reported?
-   ```
+- Internal links should be created by adding a concise id before a heading using an anchor tag and linking to that id. 
+    - Due to some markdown engines not supporting the `{#some_id}` syntax, do not use it.
+    - Do not use auto-generated ids, as they will break if the heading text changes. 
+    - Use the `<a id=` syntax instead of the older `<a name=` syntax. 
+    - Create links like this: `[some link](#some_id)`.
+    - Prefix the id with `faq_` or `exemplar_`. Use underscore between words.
+    - Example:
+        ```
+        <a id="faq_how_reporting"></a>
+        ## How should effect sizes be reported?
+        ```
 
 # FAQs
 
