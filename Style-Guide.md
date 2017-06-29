@@ -21,8 +21,10 @@ This document contains a style guide for guidelines (i.e. FAQs and exemplars).
     - Example:
         ```
         <a id="faq_how_reporting"></a>
+        
         ## How should effect sizes be reported?
         ```
+        (the blank line between <a> and header is necessary to ensure the header is parsed properly)
 
 # FAQs
 
