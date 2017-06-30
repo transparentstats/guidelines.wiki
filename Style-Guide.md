@@ -106,7 +106,7 @@ After the setup chunk, add the following code chunk (replace `n` in `boilerplate
 
 <pre lang="no-highlight"><code>```{r boilerplate_n, include = FALSE}
 set.seed(12)
-format_num &lt;- function(x, k = 3) format(x, digits = k)  # for decimal point formatting
+format_num &lt;- function(nums, sigdigits = 3) gsub("\\.$", "", formatC(nums, sigdigits, format = "fg", flag="#"))
 ```
 </code></pre>
 
