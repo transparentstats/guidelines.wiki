@@ -1,1 +1,0 @@
-*This content has been moved to the overall [[Style Guide]].*
