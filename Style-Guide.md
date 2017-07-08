@@ -12,19 +12,21 @@ This document contains a style guide for guidelines (i.e. FAQs and exemplars).
 
 - The document should include an auto-generated floating table of contents for navigation.
 
-- Internal links should be created by adding a concise id before a heading using an anchor tag and linking to that id. 
-    - Due to some markdown engines not supporting the `{#some_id}` syntax, do not use it.
+- Internal links should be created by adding an id before a heading using an anchor tag and linking to that id. 
     - Do not use auto-generated ids, as they will break if the heading text changes. 
-    - Use the `<a id=` syntax instead of the older `<a name=` syntax. 
+    - Create ids by appending them to headers with `{#some_id}`
     - Create links like this: `[some link](#some_id)`.
-    - Prefix the id with `faq_` or `exemplar_`. Use underscore between words.
-    - Example:
+    - Prefix the id with the name of the file plus `_faq_` or `_exemplar_`. Use underscore between words. Filename prefixing is needed (1) to make it easy to link to sections in other files using ids (bookdown resolves these automatically) and (2) to avoid name clashes across files.
+    - For example, a heading from the `effectsize.Rmd` file (note the heading id starts with the filename):
         ```
-        <a id="faq_how_reporting"></a>
+        ## How should effect sizes be reported? {#effectsize_faq_how_reporting}
+        ```
+    - Headings in the github wiki, by contrast, must use the `<a id=` syntax (the wiki does not support the other syntax):
+        ```
+        <a id="some_wiki_id"></a>
         
-        ## How should effect sizes be reported?
+        ## Some wiki section
         ```
-        (the blank line between `<a>` tag and header is necessary to ensure the header is parsed properly)
 
 # FAQs
 
