@@ -90,6 +90,8 @@ Concrete examples for this style guide is in the "Effect size" guide. Each of th
 ### Default packages, setup and boilerplate chunks
 For readability, we prefer to use packages in `tidyverse` over standard R or other packages when possible. Use `dplyr` for data manipulation and `ggplot2` for visualization.
 
+If you use other non-standard packages, make sure to add them in the `DESCRIPTION` file under the section `Imports` (for packages from CRAN) or `Remotes` (for packages from Github). This is necessary for Travis to compile the master branch.
+
 At the beginning of the exemplar, add the following code chunk (replace `n` in `setup_n` with the exemplar number in the document):
 
 <pre lang="no-highlight"><code>```{r setup_n, warning = FALSE, message = FALSE}
