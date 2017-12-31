@@ -1,3 +1,5 @@
+This is a rough draft of the style guide for FAQs and exemplars, to be updated as we develop it alongside our first set of FAQs and exemplars. Feedback and suggestions for refining this style guide are welcome!
+
 This document contains a style guide for guidelines (i.e. FAQs and exemplars).
 
 
