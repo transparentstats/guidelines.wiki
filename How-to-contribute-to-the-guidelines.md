@@ -1,8 +1,8 @@
 _This is a rough draft of the proposal and review process for FAQs and exemplars, to be updated as we develop the process alongside our first set of FAQs and exemplars. Feedback and suggestions for refining this process are welcome!_
 
-Herein a single document on a topic (containing an FAQ on that topic and one or more exemplars) is referred to as a *guideline*.
-
 We welcome contribution at _all_ levels. To make it easy to "dive in", we have organized this document in increasing order of workload from the contributor's perspective.
+
+Herein a single document on a topic (containing an FAQ on that topic and one or more exemplars) is referred to as a *guideline*.
 
 
 # Commenting on or suggesting changes to an existing guideline
