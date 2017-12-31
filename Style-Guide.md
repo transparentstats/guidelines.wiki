@@ -58,6 +58,11 @@ This document contains a style guide for guidelines (i.e. FAQs and exemplars).
 
 - **Exemplars should be exemplars.** Do not include two ways of doing things if one is clearly more applicable to the given data or research question. However, sometimes there is a partial ordering on what is an exemplar; e.g. approach A and B are equally okay. In this case you may include both in an exemplar, with explanation.
 
+- **Exemplars within a guideline should differ primarily along dimensions strongly related to the core topic of that guideline.** Exemplars that do not meet this criterion should be omitted, moved to another guideline, or moved to an appendix. This means, for example:
+    - There should not be two different exemplars under Effect Size that calculate a simple effect size using either frequentist or Bayesian approaches, because these differ by inferential approach but are essentially the same with respect to the effect size calculated (the topic of the Effect Size guideline). Instead one of those examples could go in the appendix or another guideline (e.g. one on Bayesian estimation or on inferential statistics or what have you).
+    - There should not be two different exemplars under Effect Size that calculate a simple effect size on a design with one independent variable and either a between subjects or within subjects design, because these differ by experimental design but the effect size is still just a mean difference. Instead, a calculation of simple effect size for a simple within subjects design might be placed in a relevant exemplar in a guideline on Repeated Measures or Experimental Design.
+    - There could be different exemplars within the Effect Size guideline showing Cohen's *d* or partial *eta*-squared, since those exemplars differ by type of effect size and are within the Effect Size guideline.
+
 - **Some guidelines may need anti-exemplars.** This may be example analyses that embody some common mistake. Anti-exemplars **must** have some corresponding exemplar with a link indicating the correct way to analyze the same dataset.
 
 - **Should include blockquotes for text to include in the paper.**
