@@ -1,6 +1,6 @@
 _This is a rough draft of the style guide for FAQs and exemplars, to be updated as we develop it alongside our first set of FAQs and exemplars. Feedback and suggestions for refining this style guide are welcome!_
 
-This document contains a style guide for guideline topics (i.e. FAQs and exemplars): it describes *what* the guidelines should look like. For a description of the mechanics of *how* to contribute the to guidelines, see [[Contributing to the Guidelines]].
+This document contains a style guide for guideline topics (i.e. FAQs and exemplars): it describes *what* the guidelines should look like. For a description of the mechanics of *how* to contribute to the guidelines, see [[Contributing to the Guidelines]].
 
 The Transparent Statistics Guidelines are organized into *topics* (e.g., "Effect Size"). Each *topic* contains an *FAQ* on that topic and one or more *exemplars*. This document gives an overall style guide as well as style guides for FAQs and exemplars.
 
