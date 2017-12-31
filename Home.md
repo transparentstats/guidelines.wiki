@@ -1,5 +1,5 @@
 Welcome to the guidelines wiki! 
 
 - [[Code of Conduct]]
-- [[Guideline proposal and review process]]
+- [[Contributing to the Guidelines]]
 - [[Style Guide]]
