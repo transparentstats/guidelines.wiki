@@ -14,7 +14,9 @@ We welcome any sort of feedback on the existing guidelines. The easiest way to "
 
 Minor changes are those that do not need broader review. These might be minor changes to style or formatting for clarity, but should not be substantial changes to content. They may also include adding a citation to an existing statement that does not change the content of the statement (merely gives it more support).
 
-1. Make changes on the corresponding topic branch.
+To propose minor changes to an existing guideline:
+
+1. Make those changes on your own branch or fork.
 
 2. Make a pull request to merge those changes onto master.
 
