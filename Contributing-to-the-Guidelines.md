@@ -18,7 +18,7 @@ To propose minor changes to an existing topic:
 
 1. Make those changes on your own branch or fork.
 
-2. Make a pull request to merge those changes onto master.
+2. Make a pull request to merge those changes onto `master`.
 
 3. Pull request is accepted by a core member (this may be the same person who is making the minor change).
 
@@ -27,9 +27,9 @@ To propose minor changes to an existing topic:
 
 Major changes are any that change meaning or add new content (e.g. a new exemplar in an existing topic).
 
-1. **Create initial version in RMarkdown/git.** New content is created on the topic branch, or some branch/fork of the corresponding topic branch. If you are contributing to the topic and do not have write access to the main repo, you can create a pull request to have your content merged onto the topic branch in the main repo when you are ready.
+1. **Create initial changes in RMarkdown/git.** New content/modifications should be created on your own branch or fork.
 
-2. **Open pull request to track review.** Authors create a pull request to merge the topic branch onto the master branch. The pull request should be titled something like *New version of [topic] topic [with X, Y, Z]* and have the **review** label, and should have two reviewers with subject matter expertise who were not involved in the creation of the new content assigned to it. This checklist should be the contents of the first comment in the pull request:
+2. **Open pull request to track review.** Authors create a pull request to merge their changes onto the `master` branch. The pull request should be titled something like *Changes to [topic] topic: [X, Y, Z]* and have the **review** label, and should have two reviewers with subject matter expertise who were not involved in the creation of the new content assigned to it. This checklist should be the contents of the first comment in the pull request:
 
     ```
     - [ ] First review by another community member *with* subject matter expertise
@@ -69,7 +69,7 @@ Major changes are any that change meaning or add new content (e.g. a new exempla
 
     All comments and discussion about the topic should be made on this pull request so that everyone involved in the review is notified and so that relevant comments and changes are documented.
 
-5. **Accept request to merge topic onto master.** Once the above reviews are complete and all boxes checked (or struck out), the pull request is accepted by a [guidelines-core](https://github.com/orgs/transparentstats/teams/guidelines-core/members) member who is *not* one of the primary topic authors.
+5. **Accept request to merge new content onto master.** Once the above reviews are complete and all boxes checked (or struck out), the pull request is accepted by a [guidelines-core](https://github.com/orgs/transparentstats/teams/guidelines-core/members) member who is *not* one of the primary topic authors.
 
 
 # Developing a new topic
@@ -79,7 +79,7 @@ To develop a new topic:
 1. **Create Google docs initial version.** FAQ started in Google docs and developed among initial authors.
 Place each FAQ as one file in the [FAQ folder on the shared Google Drive](https://drive.google.com/drive/folders/0B8SF-zy_7oe9aGd3LUNQNnlOUUE)
 
-2. **Port to markdown/git.** Once developed to a point where broader feedback is desired or once there are no more edits and comments for 5 days, FAQ is ported to Markdown in a separate branch on the main github repo named after the topic (henceforth the "topic branch"). Exemplar content is written into the same markdown file. All work on that topic will be conducted on that branch (*not* master) until it has passed review. Work on this topic can also proceed on other branches and/or other repos, but all such work must eventually end up back on the topic branch in the main repo before review.
+2. **Port to markdown/git.** Once developed to a point where broader feedback is desired or once there are no more edits and comments for 5 days, FAQ is ported to Markdown in a separate branch or fork of the main github repo (see the [[Style Guide]] for how to name related FAQ and exemplar files). All work on that topic will be conducted on that branch (*not* master) until it has passed initial review. If all initial authors of the topic have access to the main repo, one suggested approach is to create a branch on the main repo named after the topic. Otherwise, it may be necessary to either request access to the main repo or create a fork on a separate repo and give all desired authors access there.
 
 3. **Open pull request to track review.** Authors create a pull request to merge the topic branch onto the master branch. The pull request should be titled *First version of [topic] topic* and have the **review** label, and should have two reviewers with subject matter expertise who were not involved in the creation of the topic assigned to it. This checklist should be the contents of the first comment in the pull request:
 
@@ -107,4 +107,32 @@ Place each FAQ as one file in the [FAQ folder on the shared Google Drive](https:
 
 5. **Accept request to merge topic onto master.** Once the above reviews are complete and all boxes checked, the pull request is accepted by a [guidelines-core](https://github.com/orgs/transparentstats/teams/guidelines-core/members) member who is *not* one of the primary topic authors.
 
+
+# Releasing a new version of the guidelines
+
+_N.B. This section is going to need fleshing out._
+
+To make a "release" version of the guidelines:
+
+1. **Bump the version number.**
+
+1. **Open pull request to track review.** A pull request is created by a [guidelines-core](https://github.com/orgs/transparentstats/teams/guidelines-core/members) member to merge `master` onto `release`. This checklist should be the contents of the first comment in the pull request:
+
+    ```
+    - [ ] Version number bumped
+    - [ ] Endorsements solicited
+    - [ ] Endorsements updated
+    - [ ] Release tagged
+    - [ ] DOI updated
+    ```
+
+2. **Solicit endorsements.** An announcement is made that a new version of the guidelines is to be released and solicit endorsements of chapters / the whole guideline from people. *TODO: make an email template for this that links to the compiled docs and the relevant pull request, and maybe also a google form for people to submit endorsements.*
+
+3. **Update endorsements.** Update the endorsements in the repo based on the submissions.
+
+4. **Tag a release.** Tag a release in Github with the version number and a brief list of changes.
+
+4. **Update DOI.** Tagging the release will auto-generate a DOI on Zenodo (*TODO: make this happen*). Update the DOI tag in the README and in the document to use the new DOI specific to this version.
+
+5. **Merge pull request.**
 
