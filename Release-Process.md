@@ -1,4 +1,4 @@
-_N.B. This section is going to need fleshing out._
+_N.B. This is going to need fleshing out._
 
 To make a "release" version of the guidelines:
 
