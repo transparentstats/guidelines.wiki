@@ -131,7 +131,7 @@ To make a "release" version of the guidelines:
 
 1. **Update DOI.** Update the DOI tag in the README and any uses of the DOI in the document to use the new DOI specific to this version. *TODO: put a list of places to change in the checklist.*
 
-1. **Solicit endorsements.** An announcement is made that a new version of the guidelines is to be released and solicit endorsements of chapters / the whole guideline from people. *TODO: make an email template for this that links to the compiled docs and the relevant pull request, and maybe also a google form for people to submit endorsements.*
+1. **Solicit endorsements.** An announcement is made that a new version of the guidelines is to be released soon and to solicit endorsements of chapters / the guidelines from people. *TODO: make an email template for this that links to the compiled docs and the relevant pull request, and maybe also a google form for people to submit endorsements.*
 
 1. **Wait 3 weeks for endorsements.**
 
