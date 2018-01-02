@@ -3,3 +3,7 @@ We welcome contributions to the Transparent Statistics guidelines at all levels,
 - [[Code of Conduct]]
 - [[Contributing to the Guidelines]]
 - [[Style Guide]]
+
+For information on how the release process works, see this document:
+
+- [[Release Process]]
