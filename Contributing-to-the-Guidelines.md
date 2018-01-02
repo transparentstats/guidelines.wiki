@@ -125,7 +125,7 @@ To make a "release" version of the guidelines:
     - [ ] Release tagged
     ```
 
-1. **Bump the version number.** *TODO: list places to bump it in checklist.
+1. **Bump the version number.** *TODO: list places to bump it in checklist.*
 
 1. **Reserve a DOI on Zenodo.** Reserve a DOI on Zenodo for this release. This should be a new version of the previous document using Zenodo's DOI versioning. We do this manually rather than use Zenodo's auto-generate-on-Github-release feature so that we can include the DOI in the document itself.
 
