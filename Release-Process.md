@@ -1,5 +1,3 @@
-# Releasing a new version of the guidelines
-
 _N.B. This section is going to need fleshing out._
 
 To make a "release" version of the guidelines:
