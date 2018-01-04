@@ -1,19 +1,32 @@
 _This is a rough draft of the style guide for FAQs and exemplars, to be updated as we develop it alongside our first set of FAQs and exemplars. Feedback and suggestions for refining this style guide are welcome!_
 
-This document contains a style guide for guideline topics (i.e. FAQs and exemplars): it describes *what* the guidelines should look like. For a description of the mechanics of *how* to contribute to the guidelines, see [[Contributing to the Guidelines]].
+This document contains a style guide for the guidelines: it describes *what* the guidelines should look like. For a description of the mechanics of *how* to contribute to the guidelines, see [[Contributing to the Guidelines]].
 
-The Transparent Statistics Guidelines are organized into *topics* (e.g., "Effect Size"). Each *topic* contains an *FAQ* on that topic and one or more *exemplars*. This document gives an overall style guide as well as style guides for FAQs and exemplars.
+The Transparent Statistics Guidelines are organized into *chapters*. Chapter 1 lays out general guiding principles for transparent statistics. The remaining chapters are *topics* (e.g., Chapter 2 is on "Effect Size"). Each *topic* contains an *FAQ* on that topic and one or more *exemplars*.
 
-# <a id="overall"></a>Overall
+# <a id="overall"></a>All Chapters
 
-- The document should contain a *teaser figure*: an annotated plot that explains the concept in the title of the guide. The first figure should be as self-contained and self-explanatory as much as possible.
+- **Keep author list updated**. If you have contributed substantial content (or know someone who did), please update the author list at the beginning of the chapter. Substantial content means the person has either added new information (even if it's only two sentences or a few lines of code), or significantly improved the presentation (structure, grammar, wording, figures, etc.). "Substantial" doesn't mean people need to contribute a lot, but it does mean that fixing one or two typos may not be enough.
+
+# <a id="principles"></a>Chapter 1: Guiding Principles
+
+- **Focus on high-level principles**. Do not include recommendations or discussions about statistical methods and procedures such as “should we correct for multiple comparisons” or “should we remove outliers” or “is bayesian better”. These issues will be discussed in individual topic chapters (FAQs and exemplars). The first chapter is a chapter on core high-level principles (axioms) that will serve to motivate specific methodological recommendations in later chapters, and it should be method-agnostic as much as possible. It is fine, though, to mention specific methods and procedures as examples, using the *example:* format. Keep the examples very short and provide a reference if necessary.
+
+- **Focus on statistics**. Do not include discussions that pertain to research methods or study design: this is about transparent statistics. Statistics are arguably tightly connected to study design, but we can discuss issues of study design in a later chapters, if needed. Anything that pertains to statistical communication (e.g, how we frame conclusions, share material, etc) is however relevant to this chapter.
+
+- **Focus on transparency**. This chapter is not about getting our statistics right. The first principle “faithfulness” already states that our stats need to be correct, perhaps there is no need to elaborate more on this. The many ways we can get our stats wrong can be covered in much more depth in later chapters.
+
+- **Justify**. Add references as much as possible. Also justify using common sense and logics, especially when adding a new principle. The principle should be self-evident in a transparent statistics context, or should logically follow from other principles. Some redundancy in the chapter is OK, but avoid too much overlap between principles. Ask yourself if the new principle is really only a subset (or a superset) of existing principles.
+
+# <a id="topic"></a>Topic Chapters
+
+- The chapter should start with a *teaser figure*: an annotated plot that illustrates or explains the topic addressed in the chapter. The first figure should be as self-contained and self-explanatory as much as possible.
     - *Should we say this should be generated from a hidden chunk of R code? That would make it easier to edit, but also a little more annoying to develop depending on the complexity of the figure. ---Matt*
     - *I'd side with hidden R code when possible. You can just source the figure out to an external R file. Also, you can set the output format to svg via `dev: CairoSVG` ---Steve*
     - *If the whole figure can be generated in R without unreasonable amount of pain, we'll prefer that + including hidden code. Otherwise, I'd suggest generating plots in R (+ include the hidden code) and compose them together elsewhere.  (The case in point: I wouldn't be able to reproduce the effect size figure solely in R.) ---Chat*
     - *I think starting with that approach for quick prototyping of the figure is good, but once we know what we want it might be good to port it back into R at some point to make it easier for anyone to contribute to. The figure you made, for example, would be a pain to make in ggplot but I think would be doable, and once there would be able to be modified through git like everything else. ---Matt*
 
-
-- The document should include an auto-generated floating table of contents for navigation.
+- The chapter should include an auto-generated floating table of contents for navigation.
 
 - Internal links should be created by adding an id before a heading using an anchor tag and linking to that id. 
     - Do not use auto-generated ids, as they will break if the heading text changes. 
@@ -30,19 +43,20 @@ The Transparent Statistics Guidelines are organized into *topics* (e.g., "Effect
         
         ## Some wiki section
         ```
+Below are specific guidelines for the two major parts that constitute a topic: the FAQ and the exemplars.
 
-# FAQs
+# FAQ
 
-- **Should be addressed to both authors and reviewers.** Thus "you" is avoided since it's ambiguous.
+- **Should address both authors and reviewers.** Thus "you" should be avoided since it's ambiguous. If at some point you need to address either authors or reviewers, use the third person and specify the subject.
 
 - **Should focus on the "what"** (what are the accepted practices?) **rather than the "how"** (how to do things?).
     - The "what" often admits multiples possible approaches: there's rarely a single way to do things. "How" can be too specific / prescriptive; defer such details to exemplars, which show *one* way to do things rather than *the* way to do things.
     - This also keeps the FAQ brief and high-level.
-    - Nevertheless some approaches are better than others, and there is room to point this out.
+    - Nevertheless some approaches are better than others (in terms of the guiding principles from Chapter 1), and there is room to point this out.
 
 - **Should use external references as much as possible.** 
     - Avoid original content. Cite (almost) every claim.
-        - Prefer citing books, archival publications over Wikipedia or websites (as the content may change without our awareness.)
+        - Prefer citing books, archival publications over Wikipedia or websites (as the content may change without our awareness.) However, if a blog post or online article is particularly useful and informative, feel free to cite it.
     - Use quotes as backup, set in blockquotes (a new line starting with `>` in markdown).
     - Citations should try to be specific where possible: cite page numbers for papers and chapters for books (book page numbers can change from edition to edition).
 
@@ -53,7 +67,6 @@ The Transparent Statistics Guidelines are organized into *topics* (e.g., "Effect
 - **Should support random access.** Some readers may read only a specific section, instead of reading the entire FAQ. Therefore, **include links to relevant exemplars in each FAQ section.**
 
 - **Should support sequential access.** Some readers may wish to read the FAQ in sequence, so order questions logically.
-
 
 # Exemplars
 
