@@ -11,7 +11,7 @@ If you like a particular chapter and do not find anything to comment on it (or i
 To endorse a chapter:
 (TODO)
 
-# Commenting on or suggesting changes to an existing topic
+# Commenting on or suggesting changes to an existing chapter
 
 We welcome any sort of feedback on the existing chapters. The easiest way to "dive in" is to open an [issue](https://github.com/transparentstats/guidelines/issues) on Github, comment on an existing issue, or [comment on a pull request](https://help.github.com/articles/commenting-on-a-pull-request/). We value feedback, so if you are not sure where to send your feedback, open an issue!
 
