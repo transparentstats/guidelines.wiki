@@ -2,19 +2,24 @@ _This is a rough draft of the proposal and review process for FAQs and exemplars
 
 We welcome contribution at _all_ levels. To make it easy to "dive in", we have organized this document in increasing order of workload from the contributor's perspective. This document describes the mechanics of *how* to contribute to the guidelines. See the [[Style Guide]] for a description of *what* the guidelines should look like.
 
-The Transparent Statistics Guidelines are organized into *topics* (e.g., "Effect Size"). Each *topic* contains an *FAQ* on that topic and one or more *exemplars*.
+The Transparent Statistics Guidelines are organized into *chapters*. Chapter 1 lays out general guiding principles for transparent statistics. The remaining chapters are *topics* (e.g., Chapter 2 is on "Effect Size"). Each *topic* contains an *FAQ* on that topic and one or more *exemplars*.
 
+# Endorsing a chapter
+
+If you like a particular chapter and do not find anything to comment on it (or if you find that your comments have been properly taken into account), you can choose to *endorse* it. This endorsement process is important. The more a transparent statistics chapter is endorsed, the more weight it carries for the rest of the CHI community.
+
+To endorse a chapter:
+(TODO)
 
 # Commenting on or suggesting changes to an existing topic
 
-We welcome any sort of feedback on the existing topics. The easiest way to "dive in" is to open an [issue](https://github.com/transparentstats/guidelines/issues) on Github, comment on an existing issue, or [comment on a pull request](https://help.github.com/articles/commenting-on-a-pull-request/). We value feedback, so if you are not sure where to send your feedback, open an issue!
+We welcome any sort of feedback on the existing chapters. The easiest way to "dive in" is to open an [issue](https://github.com/transparentstats/guidelines/issues) on Github, comment on an existing issue, or [comment on a pull request](https://help.github.com/articles/commenting-on-a-pull-request/). We value feedback, so if you are not sure where to send your feedback, open an issue!
 
-
-# Proposing minor changes to an existing topic
+# Proposing minor changes to an existing chapter
 
 Minor changes are those that do not need broader review. These might be minor changes to style or formatting for clarity, but should not be substantial changes to content. They may also include adding a citation to an existing statement that does not change the content of the statement (merely gives it more support).
 
-To propose minor changes to an existing topic:
+To propose minor changes to an existing chapter:
 
 1. Make those changes on your own branch or fork.
 
@@ -23,13 +28,13 @@ To propose minor changes to an existing topic:
 3. Pull request is accepted by a core member (this may be the same person who is making the minor change).
 
 
-# Proposing major changes to an existing topic
+# Proposing major changes to an existing chapter
 
 Major changes are any that change meaning or add new content (e.g. a new exemplar in an existing topic).
 
 1. **Create initial changes in RMarkdown/git.** New content/modifications should be created on your own branch or fork.
 
-2. **Open pull request to track review.** Authors create a pull request to merge their changes onto the `master` branch. The pull request should be titled something like *Changes to [topic] topic: [X, Y, Z]* and have the **review** label, and should have two reviewers with subject matter expertise who were not involved in the creation of the new content assigned to it. This checklist should be the contents of the first comment in the pull request:
+2. **Open pull request to track review.** Authors create a pull request to merge their changes onto the `master` branch. The pull request should be titled something like *Changes to [chapter] chapter: [X, Y, Z]* and have the **review** label, and should have two reviewers with subject matter expertise who were not involved in the creation of the new content assigned to it. This checklist should be the contents of the first comment in the pull request:
 
     ```
     - [ ] First review by another community member *with* subject matter expertise
