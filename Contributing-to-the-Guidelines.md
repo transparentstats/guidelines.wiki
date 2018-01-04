@@ -72,9 +72,9 @@ Major changes are any that change meaning or add new content (e.g. a new exempla
     - [ ] ~~Second test by another community member *without* subject matter expertise~~
     ```
 
-    All comments and discussion about the topic should be made on this pull request so that everyone involved in the review is notified and so that relevant comments and changes are documented.
+    All comments and discussion about the chapter should be made on this pull request so that everyone involved in the review is notified and so that relevant comments and changes are documented.
 
-5. **Accept request to merge new content onto master.** Once the above reviews are complete and all boxes checked (or struck out), the pull request is accepted by a [guidelines-core](https://github.com/orgs/transparentstats/teams/guidelines-core/members) member who is *not* one of the primary topic authors.
+5. **Accept request to merge new content onto master.** Once the above reviews are complete and all boxes checked (or struck out), the pull request is accepted by a [guidelines-core](https://github.com/orgs/transparentstats/teams/guidelines-core/members) member who is *not* one of the primary chapter authors.
 
 
 # Developing a new topic
