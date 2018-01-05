@@ -81,7 +81,16 @@ Major changes are any that change meaning or add new content (e.g. a new exempla
 To develop a new topic:
 
 1. **Create Google docs initial version.** FAQ started in Google docs and developed among initial authors.
-Place each FAQ as one file in the [FAQ folder on the shared Google Drive](https://drive.google.com/drive/folders/0B8SF-zy_7oe9aGd3LUNQNnlOUUE)
+Place each FAQ as one file in the [FAQ folder on the shared Google Drive](https://drive.google.com/drive/folders/0B8SF-zy_7oe9aGd3LUNQNnlOUUE). A placeholder RMarkdown file can also be added to Github, pointing to the corresponding Google doc using a block like this:
+
+    ```
+    <mark>
+    This section is currently under draft on this [Google Doc](https://docs.google.com/PATH/TO/GOOGLE/DOC).
+    We welcome help and feedback at all levels!
+    If you would like to contribute, please see
+    [Contributing to the Guidelines](https://github.com/transparentstats/guidelines/wiki/Contributing-to-the-Guidelines).
+    </mark>
+    ```
 
 2. **Port to markdown/git.** Once developed to a point where broader feedback is desired or once there are no more edits and comments for 5 days, FAQ is ported to Markdown in a separate branch or fork of the main github repo (see the [[Style Guide]] for how to name related FAQ and exemplar files). All work on that topic will be conducted on that branch (*not* master) until it has passed initial review. If all initial authors of the topic have access to the main repo, one suggested approach is to create a branch on the main repo named after the topic. Otherwise, it may be necessary to either request access to the main repo or create a fork on a separate repo and give all desired authors access there.
 
