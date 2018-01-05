@@ -8,6 +8,16 @@ The Transparent Statistics Guidelines are organized into *chapters*. Chapter 1 l
 
 - **Keep author list updated**. If you have contributed substantial content (or know someone who did), please update the author list at the beginning of the chapter. Substantial content means the person has either added new information (even if it's only two sentences or a few lines of code), or significantly improved the presentation (structure, grammar, wording, figures, etc.). "Substantial" doesn't mean people need to contribute a lot, but it does mean that fixing one or two typos may not be enough.
 
+- **Tag incomplete sections with like to how to contribute**. Incomplete / in progress sections should be tagged "alpha" and given a link to [[Contributing to the Guidelines]] using the following block:
+
+    ```
+    <mark>
+    This section is in *alpha*. We welcome help and feedback at all levels!
+    If you would like to contribute, please see
+    [Contributing to the Guidelines](https://github.com/transparentstats/guidelines/wiki/Contributing-to-the-Guidelines).
+    </mark>
+    ```
+
 # <a id="principles"></a>Chapter 1: Guiding Principles
 
 - **Focus on high-level principles**. Do not include recommendations or discussions about statistical methods and procedures such as “should we correct for multiple comparisons” or “should we remove outliers” or “is bayesian better”. These issues will be discussed in individual topic chapters (FAQs and exemplars). The first chapter is a chapter on core high-level principles (axioms) that will serve to motivate specific methodological recommendations in later chapters, and it should be method-agnostic as much as possible. It is fine, though, to mention specific methods and procedures as examples, using the *example:* format. Keep the examples very short and provide a reference if necessary.
