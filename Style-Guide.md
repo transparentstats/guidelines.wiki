@@ -2,7 +2,7 @@ _This is a draft of the style guide for the *transparent statistics guidelines*,
 
 This document contains a style guide for the guidelines: it describes *what* the guidelines should look like. For a description of the mechanics of *how* to contribute to the guidelines, see [[Contributing to the Guidelines]].
 
-The Transparent Statistics Guidelines are organized into *chapters*. Chapter 1 lays out general guiding principles for transparent statistics. The remaining chapters are *topics* (e.g., Chapter 2 is on "Effect Size"). Each *topic* contains an *FAQ* on that topic and one or more *exemplars*.
+The Transparent Statistics Guidelines are organized into *chapters*. Chapter 1 lays out general guiding principles for transparent statistics. The remaining chapters are *topics* (e.g., Chapter 2 is on effect size). Each *topic* contains a *FAQ* on that topic and one or more *exemplars*.
 
 # <a id="overall"></a>All Chapters
 
