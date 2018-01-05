@@ -1,4 +1,4 @@
-_This is a draft of the style guide for FAQs and exemplars, to be updated as we develop it alongside our first set of FAQs and exemplars. Feedback and suggestions for refining this style guide are welcome!_
+_This is a draft of the style guide for the *transparent statistics guidelines*, to be updated as we develop it alongside our first set of chapters. Feedback and suggestions for refining this style guide are welcome!_
 
 This document contains a style guide for the guidelines: it describes *what* the guidelines should look like. For a description of the mechanics of *how* to contribute to the guidelines, see [[Contributing to the Guidelines]].
 
