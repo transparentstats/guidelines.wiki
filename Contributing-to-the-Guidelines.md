@@ -1,4 +1,4 @@
-_This is a draft of the proposal and review process for FAQs and exemplars, to be updated as we develop the process alongside our first set of FAQs and exemplars. Feedback and suggestions for refining this process are welcome!_
+_This is a draft of the proposal and review process for the *transparent statistics guidelines*, to be updated as we develop the process alongside our first set of chapters. Feedback and suggestions for refining this process are welcome!_
 
 We welcome contribution at _all_ levels. To make it easy to "dive in", we have organized this document in increasing order of workload from the contributor's perspective. This document describes the mechanics of *how* to contribute to the guidelines. See the [[Style Guide]] for a description of *what* the guidelines should look like.
 
@@ -8,8 +8,7 @@ The Transparent Statistics Guidelines are organized into *chapters*. Chapter 1 l
 
 If you like a particular chapter and do not find anything to comment on it (or if you find that your comments have been properly taken into account), you can choose to *endorse* it. This endorsement process is important. The more a transparent statistics chapter is endorsed, the more weight it carries for the rest of the CHI community.
 
-To endorse a chapter:
-(TODO)
+To endorse a chapter: (TODO)
 
 # Commenting on or suggesting changes to an existing chapter
 
