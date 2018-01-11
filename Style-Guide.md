@@ -57,26 +57,26 @@ Below are specific guidelines for the two major parts that constitute a topic: t
 
 # FAQ
 
-- **Should address both authors and reviewers.** Thus "you" should be avoided since it's ambiguous. If at some point you need to address either authors or reviewers, use the third person and specify the subject.
+- **Address both authors and reviewers.** By default, a FAQ is meant to be read both by authors and reviewers. Thus "you" should be avoided since it's ambiguous. If at some point you need to address either authors or reviewers, use the third person and specify the subject.
 
-- **Should focus on the "what"** (what are the accepted practices?) **rather than the "how"** (how to do things?).
+- **Focus on the "what"** (what are the accepted practices?) **rather than the "how"** (how to do things?).
     - The "what" often admits multiples possible approaches: there's rarely a single way to do things. "How" can be too specific / prescriptive; defer such details to exemplars, which show *one* way to do things rather than *the* way to do things.
     - This also keeps the FAQ brief and high-level.
     - Nevertheless some approaches are better than others (in terms of the guiding principles from Chapter 1), and there is room to point this out.
 
-- **Should use external references as much as possible.** 
+- **Use external references as much as possible.** 
     - Avoid original content. Cite (almost) every claim.
         - Prefer citing books, archival publications over Wikipedia or websites (as the content may change without our awareness.) However, if a blog post or online article is particularly useful and informative, feel free to cite it.
     - Use quotes as backup, set in blockquotes (a new line starting with `>` in markdown).
     - Citations should try to be specific where possible: cite page numbers for papers and chapters for books (book page numbers can change from edition to edition).
 
-- **Should briefly define terms when it helps.**
+- **Briefly define terms when it helps.** Strive to use terms in a consistent manner, and in a manner consistent with how other researchers generally use it if possible (if so, consider using citations).
 
-- **Should be as compact as possible.** Avoid repetitions, redundancies, and lengthy explanations (use refs instead).
+- **Be as brief as possible.** Avoid repetitions, redundancies, and lengthy explanations (use refs instead).
 
-- **Should support random access.** Some readers may read only a specific section, instead of reading the entire FAQ. Therefore, **include links to relevant exemplars in each FAQ section.**
+- **Support random access.** Some readers may read only a specific section, instead of reading the entire FAQ. Therefore, **include links to relevant exemplars in each FAQ section.**
 
-- **Should support sequential access.** Some readers may wish to read the FAQ in sequence, so order questions logically.
+- **Support sequential access.** Some readers may wish to read the FAQ in sequence, so order questions logically.
 
 # Exemplars
 
