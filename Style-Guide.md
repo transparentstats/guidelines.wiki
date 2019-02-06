@@ -100,6 +100,8 @@ Below are specific guidelines for the two major parts that constitute a topic: t
     - We should cut down on boilerplate code where possible.
     - Exemplars should not use localized library loading beyond their setup chunk. Rather, they should include a single chunk where someone can see all the libraries they would need to ensure are installed to run the entire code, so they can install them all at once.
 
+- **Should be as simple as possible and focus on interpretation and reporting.** The guidelines are **not** intended to be an exhaustive statistics textbook. Instead, the best exemplars are minimally complex and focus on helping people understand effective, transparent ways to report results.
+
 
 ## Basic outline of an exemplar
 
